@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Vision Deficiency Simulator</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="container">
+
+        <header>
+
+            <h1><i class="fa-solid fa-eye"></i> Color Vision Deficiency Simulator</h1>
+
+            <p>
+                Upload an image and preview how it appears to people with different
+                types of color blindness.
+            </p>
+
+        </header>
+
+        <!-- Upload -->
+
+        <section class="upload-section glass">
+
+            <div class="upload-box" id="dropArea">
+
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                <h2>Upload Image</h2>
+
+                <p>Drag & Drop or Click to Select</p>
+
+                <input type="file" id="imageInput" accept="image/*">
+
+                <button id="browseBtn">
+                    Browse Image
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Controls -->
+
+        <section class="controls glass">
+
+            <h2>Simulation Mode</h2>
+
+            <select id="filterSelect">
+
+                <option value="normal">Original</option>
+
+                <option value="protanopia">Protanopia</option>
+
+                <option value="deuteranopia">Deuteranopia</option>
+
+                <option value="tritanopia">Tritanopia</option>
+
+                <option value="achromatopsia">Achromatopsia</option>
+
+            </select>
+
+            <div class="buttons">
+
+                <button id="downloadBtn">
+                    <i class="fa-solid fa-download"></i>
+                    Download
+                </button>
+
+                <button id="resetBtn">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    Reset
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Preview -->
+
+        <section class="preview">
+
+            <div class="image-card glass">
+
+                <h2>Original Image</h2>
+
+                <canvas id="originalCanvas"></canvas>
+
+            </div>
+
+            <div class="image-card glass">
+
+                <h2>Simulation</h2>
+
+                <canvas id="filteredCanvas"></canvas>
+
+            </div>
+
+        </section>
+
+        <!-- Information -->
+
+        <section class="info">
+
+            <div class="info-card glass">
+
+                <h3>🔴 Protanopia</h3>
+
+                <p>
+                    Reduced sensitivity to red colors.
+                </p>
+
+            </div>
+
+            <div class="info-card glass">
+
+                <h3>🟢 Deuteranopia</h3>
+
+                <p>
+                    Difficulty distinguishing green shades.
+                </p>
+
+            </div>
+
+            <div class="info-card glass">
+
+                <h3>🔵 Tritanopia</h3>
+
+                <p>
+                    Difficulty distinguishing blue and yellow colors.
+                </p>
+
+            </div>
+
+            <div class="info-card glass">
+
+                <h3>⚫ Achromatopsia</h3>
+
+                <p>
+                    Complete absence of color vision (grayscale).
+                </p>
+
+            </div>
+
+        </section>
+
+        <footer>
+
+            <p>
+                Made with ❤️ using HTML, CSS & JavaScript
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
